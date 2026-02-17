@@ -1,0 +1,10 @@
+Comandos básicos
+git init
+git config --global user.name "Vampiressf"
+git config --global user.email "laurasofiaalvarezcastillo1@gmail.com"
+git config user.name
+git config user.email
+clear
+git status
+git add
+git commit -m "Listo para subir"
